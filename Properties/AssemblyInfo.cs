@@ -8,9 +8,9 @@ using System.Runtime.InteropServices;
 [assembly: AssemblyTitle("SY.Library")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
-[assembly: AssemblyCompany("HS GROUP")]
+[assembly: AssemblyCompany("JS GROUP")]
 [assembly: AssemblyProduct("SY.Library")]
-[assembly: AssemblyCopyright("Copyright © HS GROUP 2023")]
+[assembly: AssemblyCopyright("Copyright © JS GROUP 2025")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 
