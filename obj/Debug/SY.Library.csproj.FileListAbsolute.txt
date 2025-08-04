@@ -4,3 +4,9 @@ D:\ProjectWork\Space\SY.Library\obj\Debug\SY.Library.csproj.AssemblyReference.ca
 D:\ProjectWork\Space\SY.Library\obj\Debug\SY.Library.csproj.CoreCompileInputs.cache
 D:\ProjectWork\Space\SY.Library\obj\Debug\SY.Library.dll
 D:\ProjectWork\Space\SY.Library\obj\Debug\SY.Library.pdb
+D:\SY.Library\bin\Debug\SY.Library.dll
+D:\SY.Library\bin\Debug\SY.Library.pdb
+D:\SY.Library\obj\Debug\SY.Library.csproj.AssemblyReference.cache
+D:\SY.Library\obj\Debug\SY.Library.csproj.CoreCompileInputs.cache
+D:\SY.Library\obj\Debug\SY.Library.dll
+D:\SY.Library\obj\Debug\SY.Library.pdb

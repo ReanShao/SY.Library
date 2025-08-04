@@ -47,6 +47,7 @@
   <ItemGroup>
     <Compile Include="SY.Modbus.cs" />
     <Compile Include="SY.MyLog.cs" />
+    <Compile Include="SY.PLC.cs" />
     <Compile Include="SY.View.cs" />
     <Compile Include="SY.ViewModel.cs" />
     <Compile Include="SY.Ini.cs" />
